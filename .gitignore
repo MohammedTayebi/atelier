@@ -1,0 +1,15 @@
+# Secrets : ne jamais envoyer sur GitHub
+.env
+*.env
+*.pem
+*.key
+
+# Fichiers temporaires
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
